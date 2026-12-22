@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.boutiquefacile.twa",
+    "sha256_cert_fingerprints": ["25:A1:FD:9B:B2:DF:33:31:3B:7A:0B:3D:DE:87:DB:77:02:64:B4:FD:DC:EE:2D:7F:A8:CC:62:00:3E:D9:C0:D8"]
+  }
+}]
