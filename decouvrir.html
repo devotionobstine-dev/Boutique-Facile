@@ -114,19 +114,6 @@ section h2{max-width:20em}
 .hero .vis{position:relative;display:flex;justify-content:center;min-height:520px}
 .hero .vis .phone{transform:rotate(-2deg)}
 .hero .vis .receipt{position:absolute;right:max(0px,calc(50% - 250px));bottom:-8px;transform:rotate(4deg)}
-/* vidéo : rien n'est téléchargé avant que le visiteur touche « Voir la vidéo » (forfaits internet) */
-.vl{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700}
-.film .wrap{grid-template:"h v" 1fr "t v" 1fr/minmax(0,1fr) auto;gap:16px 56px}
-.film h2{grid-area:h;align-self:end}
-.film .txt{grid-area:t;display:grid;gap:14px;align-content:start;max-width:34em}
-.film .phone{grid-area:v;position:relative;width:300px}
-.film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:24px;background:#FDF4E3}
-.film .play{position:absolute;inset:0;width:100%;border:0;background:rgba(20,38,28,.18);cursor:pointer;display:grid;place-items:end center;padding:0 0 22%}
-.film .play[hidden]{display:none}
-.film .play span{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:999px;background:#0E6B47;color:#fff;font:700 1.05rem/1 var(--f-body);box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
-.film .play:active span{transform:scale(.97)}
-.film .play:focus-visible{outline-offset:-6px;border-radius:24px}
-.film svg,.vl svg{width:18px;height:18px;fill:currentColor;flex:none}
 /* fonctions */
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:center;padding-block:36px;border-top:1px solid var(--line)}
 .row:nth-of-type(even){grid-template-columns:auto minmax(0,1fr)}
@@ -192,13 +179,12 @@ ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;heigh
  .row .phone,.row:nth-of-type(even) .phone{order:2;justify-self:center}
  .ft .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .wrap>div:first-child{grid-column:1/-1}
  .btns .btn{flex:1 1 100%}
- .film .wrap{grid-template:"h" "v" "t"/minmax(0,1fr);gap:22px}.film .phone{justify-self:center}
 }
 </style></head>
 <body>
 <div class="top"><div class="wrap"><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="lgi" aria-hidden="true" focusable="false"><rect width="256" height="256" rx="56.01" fill="#0E6B47"/><g transform="translate(78.74 43.01) scale(0.52)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23,213V23H108.1A43.7,43.7 0 0 1 108.1,110.4H23M23,110.4H114.5A51.3,51.3 0 0 1 114.5,213H23" stroke="#FFFFFF" stroke-width="46"/><path d="M9.5,268.5H179.3M9.5,304.5H179.3" stroke="#F5B800" stroke-width="19"/></g></svg><span>Boutique Facile</span></a>
 <nav aria-label="Menu"><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#projet">Le projet</a><a href="#questions">Questions</a><a href="#installer">Installer</a></nav>
-<details class="mn"><summary aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div><a href="#video">La vidéo</a><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#projet">Le projet</a><a href="#questions">Questions fréquentes</a><a href="guide.html">Guide d'utilisation</a><a href="https://wa.me/905338758483">Nous écrire sur WhatsApp</a><a class="go" href="#installer">Installer l'application</a></div></details>
+<details class="mn"><summary aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#projet">Le projet</a><a href="#questions">Questions fréquentes</a><a href="guide.html">Guide d'utilisation</a><a href="https://wa.me/905338758483">Nous écrire sur WhatsApp</a><a class="go" href="#installer">Installer l'application</a></div></details>
 </div></div>
 
 <section class="hero"><div class="wrap">
@@ -206,7 +192,6 @@ ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;heigh
   <h1>La caisse de votre boutique, <em>dans votre téléphone</em>.</h1>
   <p class="lead">Boutique Facile remplace le cahier : elle note vos ventes, calcule la monnaie à rendre, suit votre stock et vous dit qui vous doit de l'argent. Même sans internet.</p>
   <div class="btns"><a class="btn pri" href="#installer">Installer gratuitement</a><a class="btn sec" href="https://wa.me/905338758483?text=Bonjour%2C%20je%20voudrais%20essayer%20Boutique%20Facile.">Demander une démonstration</a></div>
-  <a class="vl" href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14.5-8.5z"/></svg>Voir la vidéo, 37 secondes</a>
   <p class="mut">Android et iPhone. Aucun compte à créer, aucune carte bancaire.</p>
  </div>
  <div class="vis">
@@ -223,15 +208,6 @@ ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;heigh
    <div class="c">Merci de votre confiance&nbsp;!</div>
   </div>
  </div>
-</div></section>
-
-<section class="part film" id="video"><div class="wrap">
- <h2>La journée de Mamadou, en 37 secondes</h2>
- <div class="txt">
-  <p>Une petite histoire dessinée. Il est 7 h à Conakry, Mamadou ouvre sa boutique, mais son cahier ne suit plus : les dettes, le riz qui reste, la monnaie à rendre. Avec Boutique Facile, il touche le produit, il encaisse, et c'est noté. Même quand le courant est coupé.</p>
-  <p class="mut" id="vm">Tout est écrit à l'écran : elle se comprend sans le son. La lecture utilise 1,7 Mo de votre forfait internet.</p>
- </div>
- <div class="phone"><video id="vd" controls playsinline preload="none" width="720" height="1280" poster="video/affiche.webp" src="video/boutique-facile.mp4?chk=1" aria-label="Vidéo de présentation de Boutique Facile, 37 secondes, musique sans paroles"></video><button type="button" class="play" id="vp" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14.5-8.5z"/></svg>Voir la vidéo</span></button></div>
 </div></section>
 
 <section class="part" id="fonctions"><div class="wrap">
@@ -351,7 +327,7 @@ ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;heigh
 
 <footer class="ft"><div class="wrap">
  <div><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="lgi" aria-hidden="true" focusable="false"><rect width="256" height="256" rx="56.01" fill="#0E6B47"/><g transform="translate(78.74 43.01) scale(0.52)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23,213V23H108.1A43.7,43.7 0 0 1 108.1,110.4H23M23,110.4H114.5A51.3,51.3 0 0 1 114.5,213H23" stroke="#FFFFFF" stroke-width="46"/><path d="M9.5,268.5H179.3M9.5,304.5H179.3" stroke="#F5B800" stroke-width="19"/></g></svg><span>Boutique Facile</span></a><p class="mut">Caisse, stock et dettes clients pour les petits commerces, même sans internet.</p></div>
- <div><b>Application</b><a href="#video">La vidéo</a><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#installer">Installer</a></div>
+ <div><b>Application</b><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#installer">Installer</a></div>
  <div><b>Aide</b><a href="guide.html">Guide d'utilisation</a><a href="#questions">Questions fréquentes</a><a href="mentions.html">Mentions légales</a><a href="mentions.html">Confidentialité</a></div>
  <div><b>Contact</b><a href="https://wa.me/905338758483">WhatsApp +90&nbsp;533&nbsp;875&nbsp;84&nbsp;83</a><a href="#projet">Le projet</a></div>
 </div></footer>
@@ -360,13 +336,6 @@ document.getElementById('cp').addEventListener('click',function(){
  var b=this,t=document.getElementById('url').textContent;
  var sel=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('url'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Lien sélectionné'};
  try{navigator.clipboard.writeText(t).then(function(){b.textContent='Lien copié ✓'},sel)}catch(e){sel()}});
-// vidéo : un gros bouton avant la lecture, puis les commandes du téléphone. Sans JavaScript, les commandes restent là.
-// L'adresse finit par ?chk=1 pour que sw.js la laisse passer telle quelle : sinon l'iPhone ne peut pas la lire et elle remplirait la mémoire de l'appli.
-var vd=document.getElementById('vd'),vp=document.getElementById('vp');
-vd.controls=false;vp.hidden=false;
-vp.addEventListener('click',function(){if(vd.error)vd.load();vp.hidden=true;vd.controls=true;vd.focus({preventScroll:true});var p=vd.play();if(p)p.catch(function(){})});
-vd.addEventListener('ended',function(){vd.controls=false;vp.hidden=false;vp.querySelector('span').lastChild.data='Revoir la vidéo'});
-vd.addEventListener('error',function(){vd.controls=false;vp.hidden=false;document.getElementById('vm').textContent='La vidéo ne se charge pas. Vérifiez votre connexion internet, puis réessayez.'});
 var mn=document.querySelector('.mn');
 document.addEventListener('click',function(e){if(mn.open&&(!mn.contains(e.target)||e.target.closest('a')))mn.open=false});
 document.addEventListener('keydown',function(e){if(e.key=='Escape')mn.open=false});
