@@ -134,7 +134,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <div class="wrap layout">
 <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ol>
- <li><a href="#installer">Installer</a></li><li><a href="#demarrer">Premier démarrage</a></li><li><a href="#vendre">Vendre</a></li><li><a href="#credit">Crédit et dettes</a></li><li><a href="#stock">Stock</a></li><li><a href="#caisse">Caisse</a></li><li><a href="#reservations">Salons et spas</a></li><li><a href="#vendeurs">Vendeurs et codes</a></li><li><a href="#sauvegarde">Sauvegarde</a></li><li><a href="#chiffres">Rapports</a></li><li><a href="#aide">En cas de souci</a></li>
+ <li><a href="#installer">Installer</a></li><li><a href="#demarrer">Premier démarrage</a></li><li><a href="#vendre">Vendre</a></li><li><a href="#credit">Crédit et dettes</a></li><li><a href="#stock">Stock</a></li><li><a href="#caisse">Caisse</a></li><li><a href="#reservations">Salons et spas</a></li><li><a href="#vendeurs">Vendeurs et codes</a></li><li><a href="#telephones">Téléphones reliés</a></li><li><a href="#sauvegarde">Sauvegarde</a></li><li><a href="#chiffres">Rapports</a></li><li><a href="#aide">En cas de souci</a></li>
 </ol></nav>
 
 <main>
@@ -293,9 +293,41 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
  <div class="figs"><figure><div class="phone sm"><img loading="lazy" src="captures/vendeurs.webp" width="780" height="1520" alt="Écran Vendeurs et codes"></div></figure></div>
 </section>
 
+<section class="gsec" id="telephones">
+ <div class="txt">
+  <h2><small>9</small>Relier 2 ou 3 téléphones</h2>
+  <p>Le patron et ses vendeurs peuvent tenir la même boutique, chacun sur son téléphone. Le stock, les prix, les clients et les ventes se mettent à jour d'un téléphone à l'autre dès qu'il y a internet.</p>
+  <h3>Une seule fois, sur le téléphone du patron</h3>
+  <ol><li>Demandez un code d'activation sur WhatsApp. Il est gratuit pendant l'essai.</li><li>Ouvrez <b>Plus › Téléphones reliés</b>, touchez <b>J'ai un code d'activation</b> et tapez-le.</li><li>Ajoutez vos vendeurs avec leur code dans <b>Plus › Vendeurs et codes</b>, si ce n'est pas fait.</li></ol>
+  <h3>Pour chaque téléphone à relier</h3>
+  <ol><li>Sur le téléphone du patron : <b>Téléphones reliés › Relier un téléphone</b>, puis choisissez la personne. Un code de 16 caractères s'affiche. Il marche une fois, pendant 30 minutes.</li><li>Sur l'autre téléphone : installez et ouvrez l'application, touchez <b>Relier ce téléphone à une boutique</b> et tapez ce code.</li><li>Le vendeur ouvre ensuite avec son code à 4 chiffres habituel.</li></ol>
+  <h3>Au quotidien</h3>
+  <ul>
+   <li>En haut de l'écran, l'application écrit <b>Relié · à jour</b>, ou combien d'envois attendent le réseau.</li>
+   <li>Sans internet, chacun continue à vendre. Tout se rattrape quand le réseau revient et que l'application est ouverte.</li>
+   <li>Chaque vendeur ouvre et ferme <b>sa propre caisse</b>.</li>
+   <li>Prix, remises, retours et annulations se font sur le téléphone du patron.</li>
+  </ul>
+  <h3>Sans réseau, avec les derniers articles</h3>
+  <p>Coupé du réseau, un téléphone ne sait pas ce que l'autre vient de vendre. Trois réflexes suffisent.</p>
+  <ul>
+   <li><b>Je le prends, puis j'encaisse.</b> L'article est devant vous avant l'argent. Un article que vous tenez ne peut pas être vendu deux fois.</li>
+   <li>Quand un article devient rare, l'application demande : <b>L'avez-vous en main ?</b> Répondez oui seulement s'il est devant vous.</li>
+   <li>Pour une commande par téléphone, une réserve éloignée ou une livraison : <b>appelez l'autre vendeur</b> avant de prendre l'argent.</li>
+  </ul>
+  <p>Si un article est quand même vendu en trop, le patron le voit au retour du réseau, dans <b>Caisse › À surveiller</b> : l'article, les deux ventes et les deux vendeurs. Il compte, corrige le stock, livre ou rembourse.</p>
+  <h3>Si un téléphone est perdu, ou si un vendeur part</h3>
+  <p>Sur le téléphone du patron : <b>Téléphones reliés › Retirer</b>. Ce téléphone ne reçoit plus rien et se bloque dès qu'il voit internet.</p>
+  <p class="tip">Relier des téléphones ne remplace pas la sauvegarde du soir. Si le téléphone du patron est perdu, restaurez votre sauvegarde sur le nouveau, activez-le avec le même code d'activation, puis reliez de nouveau les autres.</p>
+ </div>
+ <div class="figs">
+  <figure><div class="phone sm"><img loading="lazy" src="captures/telephones.webp" width="780" height="1520" alt="Écran Téléphones reliés avec trois téléphones"></div></figure>
+ </div>
+</section>
+
 <section class="gsec" id="sauvegarde">
  <div class="txt">
-  <h2><small>9</small>La sauvegarde</h2>
+  <h2><small>10</small>La sauvegarde</h2>
   <p>Vos données sont uniquement sur ce téléphone. S'il est perdu, volé ou cassé, seule une sauvegarde permet de tout retrouver.</p>
   <ol class="steps">
    <li><div>Plus › <span class="key">Sauvegarde et mémoire</span>.</div></li>
@@ -311,7 +343,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <section class="gsec" id="chiffres">
  <div class="txt">
-  <h2><small>10</small>Rapports et conseils</h2>
+  <h2><small>11</small>Rapports et conseils</h2>
   <ul class="dots">
    <li><b>Rapports</b> : ventes, marge, bénéfice estimé, produits les plus vendus, heures de vente, par jour, semaine, mois ou année.</li>
    <li><b>Conseiller</b> : produits qui vont manquer, stock qui ne bouge pas, ventes sous le prix d'achat, clients en retard, écarts de caisse.</li>
@@ -329,7 +361,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <section class="gsec" id="aide">
  <div class="txt">
-  <h2><small>11</small>En cas de souci</h2>
+  <h2><small>12</small>En cas de souci</h2>
   <div class="faq">
    <details><summary>J'ai oublié mon code PIN</summary><p>Sur l'écran du code, touchez « Code oublié ? » et tapez le code de secours à 8 chiffres. Vous créez ensuite un nouveau code, sans perdre vos données.</p></details>
    <details><summary>J'ai perdu le code de secours aussi</summary><p>Il faut réinstaller l'application puis restaurer votre dernière sauvegarde. D'où l'importance de la sauvegarde de chaque soir.</p></details>
