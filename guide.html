@@ -159,6 +159,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
    <li><div><b>Notez le code de secours</b> à 8 chiffres sur papier. Il n'est affiché qu'une fois. Il sert si vous oubliez votre code PIN.</div></li>
    <li><div><b>Présentez votre commerce</b> : nom, activité (boutique, pharmacie, quincaillerie, salon, spa…), téléphone. L'application s'adapte à l'activité choisie. Choisissez de commencer avec un stock vide ou d'essayer avec des produits d'exemple.</div></li>
   </ol>
+  <p class="tip">Hors de Guinée, choisissez votre monnaie dans Plus › Réglages › <b>Monnaie</b>, avant votre première vente. L'application ne convertit pas les anciens montants.</p>
   <p class="tip">Les dates de péremption s'activent pour toute boutique : Plus › Réglages › <b>Dates de péremption</b>. Choisir « Pharmacie » les active aussi, avec les ordonnances et les médicaments équivalents.</p>
   <p class="tip">Mettez aussi un code de verrouillage sur le téléphone lui-même : c'est lui qui protège vraiment vos données si le téléphone est volé.</p>
   <p class="mut">L'application redemande le code quand elle reste fermée plus de 2 minutes, ou quand personne ne touche l'écran pendant 5 minutes (durée à choisir dans les Réglages). Le cadenas en haut à droite la verrouille tout de suite.</p>
@@ -232,6 +233,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
    <li><span class="key">Inventaire</span> : comptez les étagères, l'application montre les écarts avant de les appliquer.</li>
    <li><span class="key">Prix en bloc</span> : augmentez une catégorie de quelques %, avec retour arrière possible.</li>
    <li><b>À recommander</b> : les quantités proposées couvrent environ deux semaines de ventes. La commande part au fournisseur par WhatsApp.</li>
+   <li><b>Péremption</b> : filtres périmés, 30, 60 et 90 jours, avec un rapport à imprimer.</li>
+   <li><b>Catalogue</b> : vos produits et vos prix de vente, à envoyer à vos clients. Les prix d'achat et les quantités n'y sont pas.</li>
   </ul>
   <p class="tip">Seul le patron peut modifier le stock et les prix.</p>
  </div>
@@ -312,7 +315,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   <ul class="dots">
    <li><b>Rapports</b> : ventes, marge, bénéfice estimé, produits les plus vendus, heures de vente, par jour, semaine, mois ou année.</li>
    <li><b>Conseiller</b> : produits qui vont manquer, stock qui ne bouge pas, ventes sous le prix d'achat, clients en retard, écarts de caisse.</li>
-   <li><b>Comptabilité</b> : résultat, livre de caisse, situation, et fichiers Excel (CSV) pour le comptable.</li>
+   <li><b>Journal du patron</b> : annulations, prix changés, remises, tarif Gros, crédits sans plafond et écarts de caisse, avec le nom de celui qui l'a fait. Personne ne peut y effacer une ligne.</li>
+   <li><b>Comptabilité</b> : résultat, livre de caisse, situation, et fichiers Excel (CSV) pour le comptable. <b>Écritures SYSCOHADA</b> prépare les écritures par numéro de compte, à vérifier par le comptable.</li>
    <li><b>Dossier pour une banque</b> : une page avec vos chiffres des 3, 6 ou 12 derniers mois, à imprimer.</li>
   </ul>
   <p class="mut">Ces chiffres sont calculés avec ce que vous saisissez. Faites-les valider par un comptable avant une déclaration.</p>
