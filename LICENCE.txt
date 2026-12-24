@@ -1,0 +1,10 @@
+Boutique Facile
+© 2026 Abdoulaye Camara. Tous droits réservés.
+
+Ces fichiers sont publiés pour que l'application fonctionne sur les téléphones de ses utilisateurs.
+Ce n'est pas un logiciel libre. Copier, modifier, revendre ou réutiliser l'application, son code, son nom,
+son logo, ses dessins ou ses textes demande l'accord écrit d'Abdoulaye Camara.
+
+Les polices Bricolage Grotesque et Instrument Sans gardent leur propre licence (SIL Open Font License).
+
+Contact : https://boutiquefacile.app/mentions.html
