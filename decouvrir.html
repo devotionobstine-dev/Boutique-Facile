@@ -1,236 +1,288 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F4F6F3"><link rel="icon" type="image/png" href="icon-192.png">
+<meta name="theme-color" content="#07301F"><link rel="icon" type="image/png" href="icon-192.png">
 <title>Boutique Facile : caisse, stock et dettes clients sans internet</title>
-<meta name="description" content="Boutique Facile remplace le cahier du commerçant : ventes, stock, dettes clients, caisse et comptabilité sur le téléphone, même sans internet. Pour boutiques, pharmacies, quincailleries, salons et agents Mobile Money.">
+<meta name="description" content="Boutique Facile remplace le cahier du commerçant : ventes, stock, dettes clients, caisse et comptabilité sur le téléphone, même sans internet. Pour boutiques, pharmacies, quincailleries, salons de beauté, spas et agents Mobile Money.">
 <link rel="canonical" href="https://boutiquefacile.app/decouvrir.html">
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Boutique Facile">
-<meta property="og:title" content="Boutique Facile : la caisse de votre boutique, dans votre téléphone">
+<meta property="og:title" content="Boutique Facile : votre cahier sait enfin compter">
 <meta property="og:description" content="Ventes, stock, dettes clients et caisse, même sans internet. Gratuit pendant la période d'essai.">
 <meta property="og:url" content="https://boutiquefacile.app/decouvrir.html"><meta property="og:image" content="https://boutiquefacile.app/video/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <style>
-/* Pages d'accompagnement (présentation, guide) : mêmes couleurs que l'application.
-   Mise en page : colonne de lecture étroite, captures d'écran dans un cadre de téléphone à côté du texte. */
+/* Le site (présentation, guide, mentions) : même vert, mêmes couleurs, mêmes dessins et mêmes polices que l'application.
+   Toujours en clair, comme l'application. Les polices sont dans polices/ : aucune requête vers un autre site. */
+@font-face{font-family:"BF Titres";src:url(polices/titres.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"BF Textes";src:url(polices/textes.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{
- --paper:#F4F6F3;--card:#FFFFFF;--ink:#14261C;--mut:#56655B;--line:#DCE3DD;
- --green:#0E6B47;--green-d:#0A5237;--on-green:#FFFFFF;--tint:#E4F1EA;
- --amber:#F5B800;--amber-ink:#4A3800;--amber-l:#FCF5DD;--red:#B3261E;
- --frame:#1B2A21;--shadow:0 18px 40px -18px rgba(20,38,28,.35);
- --f-display:"Archivo","Arial Narrow",system-ui,sans-serif;
- --f-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
- --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
- --paper:#0E1611;--card:#15211A;--ink:#E6EEE8;--mut:#9BAEA1;--line:#26362C;
- --green:#45B783;--green-d:#2F9466;--on-green:#06140C;--tint:#163024;
- --amber:#F5B800;--amber-ink:#2A2000;--amber-l:#2C2610;--red:#F2867E;
- --frame:#05090A;--shadow:0 18px 40px -18px rgba(0,0,0,.7);color-scheme:dark}}
-:root[data-theme="dark"]{
- --paper:#0E1611;--card:#15211A;--ink:#E6EEE8;--mut:#9BAEA1;--line:#26362C;
- --green:#45B783;--green-d:#2F9466;--on-green:#06140C;--tint:#163024;
- --amber:#F5B800;--amber-ink:#2A2000;--amber-l:#2C2610;--red:#F2867E;
- --frame:#05090A;--shadow:0 18px 40px -18px rgba(0,0,0,.7);color-scheme:dark}
-
+ --hd:#07301F;--hd2:#14492F;--hdt:#D3E5DA;--or:#FFBF1F;
+ --paper:#FFFFFF;--card:#FFFFFF;--ink:#0B2A1E;--mut:#4C6357;--line:#DDE6DF;--sand:#F3F5F2;
+ --green:#0E6B47;--green-d:#0A5237;--on-green:#FFFFFF;--tint:#E4F1EA;--red:#B3261E;
+ --k1:#FFE08F;--k2:#BFE1F5;--k3:#FFC9B8;--k4:#C4E8D0;--k5:#FFD0A3;--k6:#EFEAE0;
+ --f-display:"BF Titres",system-ui,-apple-system,Roboto,sans-serif;
+ --f-body:"BF Textes",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+ color-scheme:light}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px);-webkit-text-size-adjust:100%;background:var(--hd)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.5 var(--f-body);-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--green);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
-h1,h2,h3{font-family:var(--f-display);font-stretch:85%;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.01em}
-h1{font-size:clamp(2.3rem,7vw,4rem);font-weight:850}
-h2{font-size:clamp(1.7rem,4.4vw,2.4rem);font-weight:800}
-h3{font-size:1.25rem;font-weight:750;font-stretch:90%}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-family:var(--f-display);font-weight:800;text-wrap:balance;margin:0}
+h1{font-size:clamp(3.7rem,8.2vw,6.5rem);line-height:.9;letter-spacing:-.055em}
+h2{font-size:clamp(2.4rem,5.2vw,3.9rem);line-height:.96;letter-spacing:-.05em}
+h3{font-size:1.45rem;line-height:1.08;letter-spacing:-.025em}
 p{margin:0}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.eyebrow{font-family:var(--f-display);font-stretch:100%;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
-.lead{font-size:1.2rem;color:var(--mut);max-width:34em}
+b,strong{font-weight:700}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+.lead{font-size:1.25rem;line-height:1.42;color:var(--mut);max-width:32em}
 .mut{color:var(--mut)}
-.small{font-size:.92rem}
-
+.small{font-size:.95rem}
+.ds{width:46px;height:46px;flex:none;display:block;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.k1{background:var(--k1)}.k2{background:var(--k2)}.k3{background:var(--k3)}.k4{background:var(--k4)}.k5{background:var(--k5)}.k6{background:var(--k6)}
 /* barre du haut */
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--paper);background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:var(--f-display);font-weight:800;font-stretch:90%;font-size:1.15rem}
-.brand svg{width:34px;height:34px;flex:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--hd)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--hd);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:11px;color:inherit;text-decoration:none;font-family:var(--f-display);font-weight:800;letter-spacing:-.02em;font-size:1.25rem}
+.brand svg{width:40px;height:40px;flex:none}
 .brand span{white-space:nowrap}
 .top nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-.top nav a{font-weight:700;text-decoration:none;padding:8px 10px;border-radius:999px;font-size:.95rem}
-.top nav a:hover{background:var(--tint)}
-@media (max-width:560px){.top nav a:not(:last-child){display:none}}
-
+.top nav a{color:var(--hdt);font-weight:600;text-decoration:none;padding:10px 13px;border-radius:12px;font-size:1.02rem}
+.top nav a:hover{background:var(--hd2);color:#fff}
+@media (max-width:560px){.top nav a:not(:last-child){display:none}.top nav a{background:var(--hd2);color:#fff;white-space:nowrap;font-size:.95rem;padding:11px 12px}.brand{gap:9px;font-size:1.12rem}}
 /* boutons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:14px;font:700 1.05rem/1 var(--f-body);text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn.pri{background:var(--green);color:var(--on-green)}
-.btn.pri:hover{background:var(--green-d)}
-.btn.sec{border-color:var(--line);color:var(--ink);background:var(--card)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:8px 26px;border-radius:16px;font:700 1.12rem/1.2 var(--f-body);text-decoration:none;text-align:center;transition:transform .12s ease,background .12s ease}
+.btn:active{transform:scale(.98)}
+.btn.pri{background:var(--or);color:var(--ink)}
+.btn.pri:hover{background:#FFCB47}
+.btn.sec{background:var(--k6);color:var(--ink)}
+.dark .btn.sec{background:var(--hd2);color:#fff}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-
-/* cadre de téléphone autour d'une capture */
-.phone{width:270px;max-width:100%;border:9px solid var(--frame);border-radius:34px;background:var(--frame);box-shadow:var(--shadow);overflow:hidden;flex:none}
-.phone img{border-radius:24px}
-.phone.sm{width:230px}
-
-/* reçu imprimé (format réel des reçus de l'application) */
-.receipt{font-family:var(--f-mono);font-size:.8rem;line-height:1.5;background:#FFFEF8;color:#1E241F;width:250px;padding:16px 16px 22px;box-shadow:var(--shadow);border-radius:4px 4px 0 0;position:relative;font-variant-numeric:tabular-nums}
-.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(-45deg,transparent 7px,#FFFEF8 0) 0 0/14px 10px,linear-gradient(45deg,transparent 7px,#FFFEF8 0) 0 0/14px 10px}
-.receipt .c{text-align:center}
-.receipt hr{border:0;border-top:1px dashed #9AA49C;margin:8px 0}
-.receipt .r{display:flex;justify-content:space-between;gap:10px}
-.receipt .r span:first-child{min-width:0}
-.receipt b{font-weight:500}
-.receipt .tt{font-size:.92rem;font-weight:500}
-.receipt .chg{background:#FFE9A3;margin:6px -6px 0;padding:2px 6px}
-
+/* fond vert */
+.dark{background:var(--hd);color:#fff}
+.dark .mut,.dark .lead{color:var(--hdt)}
+.dark a:not(.btn){color:#fff}
+/* bande de motif : ronds et losanges, dans les couleurs de l'appli */
+.pag{height:48px;background:var(--hd) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='48'%3E%3Cg fill='none' stroke-width='7'%3E%3Ccircle cx='24' cy='24' r='15.5' stroke='%23FFBF1F'/%3E%3Ccircle cx='120' cy='24' r='15.5' stroke='%23FF7F5C'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='5.500' fill='%23FFBF1F'/%3E%3Ccircle cx='120' cy='24' r='5.500' fill='%23FF7F5C'/%3E%3Cpath fill-rule='evenodd' d='M72 3l21 21-21 21-21-21zM72 14l-10 10 10 10 10-10z' fill='%236FC498'/%3E%3Cpath fill-rule='evenodd' d='M168 3l21 21-21 21-21-21zM168 14l-10 10 10 10 10-10z' fill='%238CCBEE'/%3E%3C/svg%3E") 50% 0/192px 48px repeat-x}
+/* téléphone autour d'une capture */
+.phone{width:294px;max-width:100%;border:9px solid #021A10;border-radius:42px;background:#021A10;overflow:hidden;flex:none}
+.phone img{border-radius:33px}
+.phone.sm{width:254px;border-radius:38px}
+.phone.sm img{border-radius:29px}
 /* pied de page */
-.foot{border-top:1px solid var(--line);margin-top:72px}
-.foot .wrap{padding-block:28px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
-.url{font-family:var(--f-mono);font-size:.9rem;word-break:break-all;background:var(--card);border:1px solid var(--line);padding:6px 10px;border-radius:8px;user-select:all}
+.foot{background:var(--hd);color:#fff;margin-top:72px}
+.foot .wrap{padding-block:32px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+.foot a{color:#fff}
+.foot .mut{color:var(--hdt)}
+.url{font-weight:600;word-break:break-all;background:var(--sand);color:var(--ink);padding:9px 13px;border-radius:12px;user-select:all}
 
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
-section h2{max-width:20em}
-.part{padding-block:64px 0}
-.part>.wrap{display:grid;gap:26px}
-.part header{display:grid;gap:10px;max-width:42em}
+section{position:relative}
+.part{padding-block:72px 0}
+.part>.wrap{display:grid;gap:30px}
+.part header{display:grid;gap:12px;max-width:46rem}
+ul.k{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+ul.k li{padding-left:28px;position:relative}
+ul.k li::before{content:"";position:absolute;left:3px;top:.5em;width:13px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
 /* menu : liens en ligne sur ordinateur, bouton sur téléphone */
 .top nav{flex-wrap:nowrap}
 .mn{display:none;position:relative}
-.mn summary{list-style:none;cursor:pointer;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:var(--card)}
+.mn summary{list-style:none;cursor:pointer;width:48px;height:48px;border-radius:24px;display:grid;place-items:center;background:var(--hd2)}
 .mn summary::-webkit-details-marker{display:none}
-.mn summary svg{width:24px;height:24px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
-.mn div{position:absolute;right:0;top:54px;width:min(300px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:8px;display:grid}
-.mn div a{padding:13px 14px;border-radius:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.mn summary svg{width:24px;height:24px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+.mn div{position:absolute;right:0;top:58px;width:min(310px,calc(100vw - 44px));background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(2,26,16,.45);padding:10px;display:grid}
+.mn div a{padding:13px 14px;border-radius:13px;font-weight:600;text-decoration:none;color:var(--ink)}
 .mn div a:active{background:var(--tint)}
-.mn div a.go{background:var(--green);color:var(--on-green);text-align:center;margin-top:6px}
-@media (max-width:900px){.top nav{display:none}.mn{display:block}}
+.mn div a.go{background:var(--or);text-align:center;margin-top:6px;font-weight:700}
+@media (max-width:960px){.top nav{display:none}.mn{display:block}}
 /* accueil */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:56px 24px}
-.hero h1 em{font-style:normal;color:var(--green);background:linear-gradient(transparent 62%,var(--amber-l) 0);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--amber) 55%,transparent) 0)}
-.hero .txt{display:grid;gap:22px;min-width:0}
-.hero .vis{position:relative;display:flex;justify-content:center;min-height:520px}
-.hero .vis .phone{transform:rotate(-2deg)}
-.hero .vis .receipt{position:absolute;right:max(0px,calc(50% - 250px));bottom:-8px;transform:rotate(4deg)}
+.hero{background:var(--hd);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:16px}
+.hero .txt{display:grid;gap:26px;justify-items:start;padding-block:36px 56px}
+.hero .lead{color:var(--hdt);font-size:1.3rem;max-width:25em}
+.hero .go{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px}
+.vl{display:inline-flex;align-items:center;gap:10px;min-height:48px;font-weight:600;color:#fff;text-decoration:none}
+.vl svg{width:18px;height:18px;fill:var(--or);flex:none}
+.hero .vis{position:relative;height:620px;max-width:430px;width:100%;justify-self:center;align-self:end}
+.hero .vis .phone{position:absolute;left:50%;top:24px;width:344px;margin-left:-172px;height:596px;border-bottom:0;border-radius:42px 42px 0 0}
+.hero .vis .phone img{border-radius:33px 33px 0 0}
+.jt{position:absolute;width:86px;height:86px;border-radius:24px;display:grid;place-items:center;color:var(--ink)}
+.jt .ds{width:54px;height:54px}
+.jt:nth-child(2){left:-20px;top:170px;transform:rotate(-8deg)}
+.jt:nth-child(3){right:-22px;top:110px;transform:rotate(7deg)}
+.jt:nth-child(4){right:-20px;top:390px;transform:rotate(-6deg)}
+.jt:nth-child(5){left:-16px;top:436px;transform:rotate(8deg)}
+/* trois gestes */
+.g3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 34px}
+.g3 li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:17px;align-items:center}
+.g3 .cs,.cs{width:78px;height:78px;border-radius:21px;display:grid;place-items:center;flex:none}
+.g3 p{color:var(--mut);line-height:1.35}
+/* bloc jaune : les dettes */
+.det{background:var(--k1);margin-top:72px}
+.det .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px 64px;align-items:center;padding-block:60px 64px}
+.det .txt{display:grid;gap:20px}
+.fiche{background:#fff;border-radius:22px;padding:18px 20px;display:grid;gap:14px}
+.fiche .l{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.fiche strong{font-family:var(--f-display);font-weight:800;font-size:1.35rem;letter-spacing:-.025em;display:block;line-height:1.15}
+.fiche .m{font-size:2.1rem;white-space:nowrap}
+.fiche span span{color:var(--mut);font-size:1rem}
+.fiche .msg{background:var(--k4);border-radius:16px 16px 16px 5px;padding:12px 15px;font-size:1rem;line-height:1.4}
+/* sans internet */
+.net .wrap{grid-template-columns:minmax(0,1fr) auto;gap:18px 40px;align-items:start}
+.net h2{max-width:11em}.net p{grid-column:1/-1}
+.net .cs{width:120px;height:120px;border-radius:32px}
+.net .cs .ds{width:74px;height:74px}
 /* vidéo : rien n'est téléchargé avant que le visiteur touche « Voir la vidéo » (forfaits internet) */
-.vl{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700}
-.film .wrap{grid-template:"h v" 1fr "t v" 1fr/minmax(0,1fr) auto;gap:16px 56px}
-.film h2{grid-area:h;align-self:end}
+.film .wrap{grid-template:"h v" 1fr "t v" 1fr/minmax(0,1fr) auto;gap:18px 64px}
+.film h2{grid-area:h;align-self:end;max-width:12em}
 .film .txt{grid-area:t;display:grid;gap:14px;align-content:start;max-width:34em}
-.film .phone{grid-area:v;position:relative;width:300px}
-.film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:24px;background:#FDF4E3}
-.film .play{position:absolute;inset:0;width:100%;border:0;background:rgba(20,38,28,.18);cursor:pointer;display:grid;place-items:end center;padding:0 0 22%}
+.film .phone{grid-area:v;position:relative;width:312px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:33px;background:#FDF4E3}
+.film .play{position:absolute;inset:0;width:100%;border:0;background:rgba(7,48,31,.18);cursor:pointer;display:grid;place-items:end center;padding:0 0 22%}
 .film .play[hidden]{display:none}
-.film .play span{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:999px;background:#0E6B47;color:#fff;font:700 1.05rem/1 var(--f-body);box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.film .play span{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 24px;border-radius:16px;background:var(--or);color:var(--ink);font:700 1.1rem/1 var(--f-body);box-shadow:0 12px 26px -8px rgba(2,26,16,.6)}
 .film .play:active span{transform:scale(.97)}
-.film .play:focus-visible{outline-offset:-6px;border-radius:24px}
-.film .q{justify-self:start;font:700 1rem var(--f-body);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;min-height:48px;padding:8px 18px;cursor:pointer}
+.film .play:focus-visible{outline-offset:-6px;border-radius:33px}
+.film .q{justify-self:start;font:700 1rem var(--f-body);border:0;background:var(--k6);color:var(--ink);border-radius:14px;min-height:50px;padding:8px 18px;cursor:pointer}
 .film .q[hidden]{display:none}
-.film svg,.vl svg{width:18px;height:18px;fill:currentColor;flex:none}
-/* fonctions */
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:center;padding-block:36px;border-top:1px solid var(--line)}
-.row:nth-of-type(even){grid-template-columns:auto minmax(0,1fr)}
-.row:nth-of-type(even) .phone{order:-1}
-.row .txt{display:grid;gap:14px;min-width:0;max-width:34em}
-ul.k{margin:0;padding:0;list-style:none;display:grid;gap:8px}
-ul.k li{padding-left:26px;position:relative}
-ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--amber)}
-/* métiers : une liste à ouvrir, une ligne par métier */
-.job{border-top:1px solid var(--line)}
-.job:last-of-type{border-bottom:1px solid var(--line)}
-.job summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 2px;font-weight:700;font-size:1.12rem}
-.job summary::-webkit-details-marker{display:none}
-.job summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s ease}
-.job[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
-.job>div{padding:0 2px 22px;display:grid;gap:12px;max-width:46em}
+.film .play svg{width:18px;height:18px;fill:currentColor;flex:none}
+/* fonctions : un grand panneau de couleur par fonction */
+.fx{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 56px;border-radius:32px;padding:0 52px;overflow:hidden;align-items:center}
+.row .txt{display:grid;gap:16px;min-width:0;max-width:34em;padding-block:46px}
+.row h3{font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1;letter-spacing:-.04em}
+.row .phone{align-self:end;margin-top:44px;height:430px;border-bottom:0;border-radius:38px 38px 0 0}
+.row .phone img{border-radius:29px 29px 0 0}
+.row .mut{color:var(--ink);opacity:.8}
+.row.gold{background:var(--or)}
+/* métiers : des tuiles comme dans l'appli ; on touche, la tuile s'ouvre */
+.mts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.mt{border-radius:22px}
+.mt summary{list-style:none;cursor:pointer;min-height:146px;padding:17px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-radius:22px;position:relative}
+.mt summary::-webkit-details-marker{display:none}
+.mt summary strong{font-family:var(--f-display);font-weight:800;font-size:1.3rem;line-height:1.05;letter-spacing:-.025em}
+.mt summary::after{content:"";position:absolute;right:20px;top:24px;width:11px;height:11px;border-right:3px solid;border-bottom:3px solid;transform:rotate(45deg);transition:transform .2s ease}
+.mt[open] summary::after{transform:translateY(6px) rotate(225deg)}
+.mt[open]{grid-column:1/-1}
+.mt>div{padding:2px 18px 22px;display:grid;gap:12px;max-width:46em}
 /* bande verte */
-.facts{background:var(--green);color:var(--on-green);margin-top:64px}
-.facts .wrap{padding-block:48px;display:grid;gap:28px}
-.facts h2{color:inherit}
-.facts .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.facts .grid div{display:grid;gap:6px;align-content:start}
-.facts .grid b{font-family:var(--f-display);font-stretch:90%;font-size:1.2rem}
-.facts .grid p{opacity:.9}
-.facts .btn.pri{background:#fff;color:#0A5237}
-.facts .btn.sec{background:transparent;color:inherit;border-color:rgba(255,255,255,.55)}
+.facts{margin-top:72px}
+.facts .wrap{padding-block:56px 64px;display:grid;gap:36px}
+.facts .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px}
+.facts .grid div{display:grid;gap:7px;align-content:start}
+.facts .grid b{font-family:var(--f-display);font-weight:800;font-size:1.4rem;letter-spacing:-.025em;line-height:1.1}
+.facts .grid p{color:var(--hdt)}
 /* tarifs */
-.pr{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:stretch}
-.pr>div{border-radius:20px;padding:26px;display:grid;gap:14px;align-content:start}
-.pr .now{background:var(--card);border:2px solid var(--green)}
-.pr .later{border:1px dashed var(--mut)}
-.pr .amt{font-family:var(--f-display);font-weight:850;font-size:2.4rem;line-height:1}
+.pr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.pr>div{border-radius:28px;padding:30px;display:grid;gap:18px;align-content:start}
+.pr .amt{font-family:var(--f-display);font-weight:800;font-size:4rem;line-height:.95;letter-spacing:-.05em}
+.pr .btn.pri{background:var(--hd);color:#fff}
 /* étapes */
-.rd{list-style:none;margin:0;padding:0;display:grid}
-.rd li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 14px;padding-bottom:24px;position:relative}
-.rd li::before{content:"";width:18px;height:18px;border-radius:50%;border:4px solid var(--line);background:var(--paper);margin-top:4px;z-index:1}
-.rd li.ok::before{border-color:var(--green);background:var(--green)}
-.rd li.cur::before{border-color:var(--amber);background:var(--amber)}
-.rd li:not(:last-child)::after{content:"";position:absolute;left:8px;top:18px;bottom:-6px;width:2px;background:var(--line)}
-.rd div{display:grid;gap:4px;max-width:44em}
-.st{font-size:.9rem;font-weight:700;color:var(--mut)}
-.ok .st{color:var(--green)}
-/* qui, installer */
-.who{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:start}
-.who>div{display:grid;gap:14px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
-.two>div{display:grid;gap:12px;align-content:start;border-top:3px solid var(--green);padding-top:16px}
-.two ol{margin:0;padding-left:1.3em;display:grid;gap:6px}
+.rd{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rd li{border-radius:22px;padding:18px 20px 22px;background:var(--sand);display:grid;gap:8px;align-content:start}
+.rd li.ok{background:var(--k4)}.rd li.cur{background:var(--or)}
+.rd b{font-family:var(--f-display);font-weight:800;font-size:1.25rem;line-height:1.08;letter-spacing:-.025em}
+.rd p{line-height:1.4}
+.st{font-size:.95rem;font-weight:700}
+/* qui */
+.who{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:start}
+.who>div{display:grid;gap:14px;justify-items:start}
+/* questions */
+.qs{display:grid;gap:10px;max-width:52rem}
+.job{background:var(--sand);border-radius:20px}
+.job summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:19px 20px;font-weight:700;font-size:1.15rem;line-height:1.3}
+.job summary::-webkit-details-marker{display:none}
+.job summary::after{content:"";flex:none;width:11px;height:11px;border-right:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s ease}
+.job[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.job>div{padding:0 20px 20px}
+/* installer */
+.end{margin-top:76px}
+.end .wrap{padding-block:60px 72px;display:grid;gap:34px}
+.end h2{font-size:clamp(3rem,7vw,5.2rem);line-height:.92;max-width:9em}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.two>div{display:grid;gap:12px;align-content:start;background:var(--hd2);border-radius:24px;padding:24px 26px}
+.two ol{margin:0;padding-left:1.25em;display:grid;gap:7px}
 .copy{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.copy button{font:700 .95rem var(--f-body);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+.copy .url{background:var(--hd2);color:#fff}
+.copy button{font:700 1rem var(--f-body);border:0;background:var(--hd2);color:#fff;border-radius:12px;min-height:48px;padding:6px 18px;cursor:pointer}
 /* pied de page */
-.ft{border-top:1px solid var(--line);margin-top:0}
-.ft .wrap{padding-block:40px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:28px}
-.ft .wrap>div{display:grid;gap:4px;align-content:start}
+.ft{background:var(--hd);color:#fff}
+.ft .wrap{padding-block:44px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px}
+.ft .wrap>div{display:grid;gap:3px;align-content:start}
 .ft b{margin-bottom:4px}
-.ft a:not(.brand){text-decoration:none;padding-block:6px}
+.ft p{color:var(--hdt);margin-top:10px;max-width:24em}
+.ft a:not(.brand){color:var(--hdt);text-decoration:none;padding-block:7px}
 .ft a:hover{text-decoration:underline}
-@media (max-width:860px){
- .hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:32px 8px}
- .hero .vis{min-height:0;padding-bottom:60px}
- .hero .vis .receipt{right:0;bottom:0;width:210px;font-size:.72rem}
- .row,.row:nth-of-type(even),.facts .grid,.pr,.who,.two{grid-template-columns:minmax(0,1fr)}
- .row .phone,.row:nth-of-type(even) .phone{order:2;justify-self:center}
- .ft .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .wrap>div:first-child{grid-column:1/-1}
+@media (max-width:1000px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+ .hero .txt{padding-block:26px 26px}
+ .hero .vis{height:480px;max-width:346px}
+ .hero .vis .phone{width:294px;margin-left:-147px;top:8px;height:472px}
+ .jt{width:60px;height:60px;border-radius:17px}.jt .ds{width:38px;height:38px}
+ .jt:nth-child(2){left:-14px;top:150px}.jt:nth-child(3){right:-14px;top:112px}.jt:nth-child(4){right:-14px;top:318px}.jt:nth-child(5){left:-14px;top:356px}
+ .g3,.det .wrap,.pr,.who,.two{grid-template-columns:minmax(0,1fr)}
+ .facts .grid,.rd{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .row{padding:0 34px;gap:10px 30px}
+}
+@media (max-width:760px){
+ .part{padding-block:52px 0}.det{margin-top:52px}.facts{margin-top:56px}.end{margin-top:56px}
+ .hero .go,.hero .go .btn{width:100%}.vl{margin-inline:auto}
  .btns .btn{flex:1 1 100%}
- .film .wrap{grid-template:"h" "v" "t"/minmax(0,1fr);gap:22px}.film .phone{justify-self:center}
+ .det .wrap{padding-block:44px 46px}
+ .net .cs{width:84px;height:84px;border-radius:23px}.net .cs .ds{width:52px;height:52px}
+ .net .wrap{gap:14px}
+ .row{grid-template-columns:minmax(0,1fr);border-radius:28px;padding:0 22px}
+ .row .txt{padding-block:32px 0}
+ .row .phone{justify-self:center;margin-top:18px;height:360px}
+ .facts .grid,.rd{grid-template-columns:minmax(0,1fr)}
+ .mt summary{min-height:126px;padding:15px 16px}.mt summary strong{font-size:1.2rem}.mt>div{padding:2px 16px 20px}
+ .pr>div{padding:26px 22px}
+ .film .wrap{grid-template:"h" "v" "t"/minmax(0,1fr);gap:24px}.film .phone{justify-self:center}
+ .ft .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .wrap>div:first-child{grid-column:1/-1}
 }
 </style></head>
 <body>
 <div class="top"><div class="wrap"><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="lgi" aria-hidden="true" focusable="false"><rect width="256" height="256" rx="56.01" fill="#0E6B47"/><g transform="translate(78.74 43.01) scale(0.52)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23,213V23H108.1A43.7,43.7 0 0 1 108.1,110.4H23M23,110.4H114.5A51.3,51.3 0 0 1 114.5,213H23" stroke="#FFFFFF" stroke-width="46"/><path d="M9.5,268.5H179.3M9.5,304.5H179.3" stroke="#F5B800" stroke-width="19"/></g></svg><span>Boutique Facile</span></a>
 <nav aria-label="Menu"><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#projet">Le projet</a><a href="#questions">Questions</a><a href="#installer">Installer</a></nav>
-<details class="mn"><summary aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div><a href="#video">La vidéo</a><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#projet">Le projet</a><a href="#questions">Questions fréquentes</a><a href="guide.html">Guide d'utilisation</a><a href="https://wa.me/905338758483">Nous écrire sur WhatsApp</a><a class="go" href="#installer">Installer l'application</a></div></details>
+<details class="mn"><summary aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5h16M4 15.5h16"/></svg></summary><div><a href="#video">La vidéo</a><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#projet">Le projet</a><a href="#questions">Questions fréquentes</a><a href="guide.html">Guide d'utilisation</a><a href="https://wa.me/905338758483">Nous écrire sur WhatsApp</a><a class="go" href="#installer">Installer l'application</a></div></details>
 </div></div>
 
 <section class="hero"><div class="wrap">
  <div class="txt">
-  <h1>La caisse de votre boutique, <em>dans votre téléphone</em>.</h1>
-  <p class="lead">Boutique Facile remplace le cahier : elle note vos ventes, calcule la monnaie à rendre, suit votre stock et vous dit qui vous doit de l'argent. Même sans internet.</p>
-  <div class="btns"><a class="btn pri" href="#installer">Installer gratuitement</a><a class="btn sec" href="https://wa.me/905338758483?text=Bonjour%2C%20je%20voudrais%20essayer%20Boutique%20Facile.">Demander une démonstration</a></div>
-  <a class="vl" href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14.5-8.5z"/></svg>Voir la vidéo, 1 min 38</a>
-  <p class="mut">Android et iPhone. Aucun compte à créer, aucune carte bancaire.</p>
+  <h1>Votre cahier sait enfin compter.</h1>
+  <p class="lead">Ventes, monnaie, stock et dettes, dans votre téléphone. Même sans internet.</p>
+  <div class="go"><a class="btn pri" href="#installer">Installer gratuitement</a><a class="vl" href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14.5-8.5z"/></svg>Voir la vidéo, 1 min 38</a></div>
  </div>
- <div class="vis">
-  <div class="phone"><img src="captures/encaisser.webp" width="780" height="1520" alt="Écran Encaisser : total 700 000 GNF, le client donne 750 000, monnaie à rendre 50 000 GNF"></div>
-  <div class="receipt" aria-label="Exemple de reçu">
-   <div class="c"><b>Boutique du Marché</b><br>Tél. 622 00 00 00</div><hr>
-   Reçu n° 000075<br>Vendeur : Patron<hr>
-   <div class="r"><span>2 × Riz 25 kg</span><span>560 000</span></div>
-   <div class="r"><span>1 × Huile 5 L</span><span>110 000</span></div>
-   <div class="r"><span>2 × Sucre 1 kg</span><span>30 000</span></div><hr>
-   <div class="r tt"><span>TOTAL</span><span>700 000 GNF</span></div>
-   <div class="r"><span>Donné</span><span>750 000</span></div>
-   <div class="r chg"><span>Rendu</span><span>50 000</span></div><hr>
-   <div class="c">Merci de votre confiance&nbsp;!</div>
-  </div>
- </div>
+ <div class="vis"><div class="phone"><img src="captures/panier.webp" width="780" height="1520" alt="Écran Vendre : chaque produit a son dessin et sa couleur, le panier est à 700 000 GNF"></div><span class="jt k1"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M13 12c-5 6-7 13-6 20 .4 3 3 4 13 4s12.6-1 13-4c1-7-1-14-6-20zM13 12l-2-7h18l-2 7M14 24h12"/></svg></span><span class="jt k2"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M17 4h6v5l3 4v20a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3V13l3-4zM14 20c2 2 4-2 6 0s4-2 6 0"/></svg></span><span class="jt k3"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M10 9c0-2 4.5-3.5 10-3.5S30 7 30 9s-4.5 3.5-10 3.5S10 11 10 9zM10 9v22c0 2 4.5 3.5 10 3.5S30 33 30 31V9M10 18c0 2 4.5 3.5 10 3.5S30 20 30 18"/></svg></span><span class="jt k4"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 18h24a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6a4 4 0 0 1 4-4zM13 25h14M12 12h.01M20 8h.01M27 12h.01"/></svg></span></div>
+</div></section>
+<div class="pag"></div>
+
+<section class="part"><div class="wrap">
+ <h2>Trois gestes, c'est vendu.</h2>
+ <ol class="g3">
+  <li><span class="cs k1"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M15 21V9a3 3 0 0 1 6 0v10l8 2c2 .5 3 2 3 4l-1 6c-.500 2.500-2 4-5 4h-5c-2 0-3.500-1-5-3l-6-8c-1.500-2 1-4.500 3-3z"/></svg></span><div><h3>Touchez l'article</h3><p>Chaque produit a son dessin et sa couleur.</p></div></li>
+  <li><span class="cs k4"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 12h30v17H5zM20 25a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM10 20.500h.01M30 20.500h.01"/></svg></span><div><h3>Tapez ce que le client donne</h3><p>Espèces, Mobile Money ou crédit.</p></div></li>
+  <li><span class="cs k2"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M14 24a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM26 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16z"/></svg></span><div><h3>Rendez la monnaie</h3><p>L'appli l'a déjà calculée.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="det"><div class="wrap">
+ <div class="txt"><h2>Mariama vous doit combien&nbsp;?</h2>
+  <p>Chaque crédit est noté au nom du client, avec la date promise. Il peut payer une partie maintenant et le reste plus tard. Le message de relance est déjà écrit.</p></div>
+ <div class="fiche"><div class="l"><span><strong>Mariama Bah</strong><span>Promis pour samedi</span></span><strong class="m">90&nbsp;000</strong></div><p class="msg">Bonjour Mariama Bah, c'est Boutique du Marché. Vous nous devez 90&nbsp;000&nbsp;GNF. Merci de passer régler.</p></div>
+</div></section>
+
+<section class="part net"><div class="wrap">
+ <h2>Pas d'internet&nbsp;? Vous vendez quand même.</h2><span class="cs k2"><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 16c8-7 20-7 28 0M12 23c5-4 11-4 16 0M20 31h.01M7 6l26 28"/></svg></span>
+ <p class="lead">Une fois installée, l'application marche dans le téléphone, sans connexion. Le courant coupe, le réseau aussi : la caisse continue.</p>
 </div></section>
 
 <section class="part film" id="video"><div class="wrap">
- <h2>Une même application, de la boutique au spa</h2>
+ <h2>De la boutique au spa, en 1 min 38</h2>
  <div class="txt">
-  <p>Conakry se réveille, les clients arrivent, et le cahier ne suit plus. Ce petit film d'animation vous emmène à la boutique, à la pharmacie, au salon de beauté et au spa, avec les vrais écrans de l'application. Même quand le courant est coupé.</p>
+  <p>Conakry se réveille, les clients arrivent, et le cahier ne suit plus. Ce petit film d'animation vous emmène à la boutique, à la pharmacie, au salon de beauté et au spa.</p>
   <p class="mut" id="vm">1 min 38, avec la voix et des sous-titres. La lecture utilise 5,3 Mo de votre forfait internet.</p>
   <button type="button" class="q" id="vq" hidden>Voir en haute qualité (17 Mo)</button>
  </div>
@@ -238,84 +290,79 @@ ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;heigh
 </div></section>
 
 <section class="part" id="fonctions"><div class="wrap">
- <header><h2>Ce que l'application fait pour vous, du matin au soir</h2></header>
- <div>
- <div class="row">
-  <div class="txt"><h3>Vendre en quelques touches</h3>
-   <p>Touchez les produits, puis Espèces, Mobile Money ou À crédit. Tapez ce que le client donne : la monnaie à rendre s'affiche tout de suite.</p>
-   <ul class="k"><li>Vente à l'unité, au carton, au poids, au détail ou en gros.</li><li>Paiement partagé : une partie en espèces, le reste sur Orange Money ou à crédit.</li><li>Codes-barres avec la caméra du téléphone ou une douchette.</li><li>Reçu envoyé par WhatsApp ou SMS, ou imprimé.</li></ul></div>
-  <div class="phone sm"><img loading="lazy" src="captures/panier.webp" width="780" height="1520" alt="Écran Vendre avec les produits et le panier à 700 000 GNF"></div>
+ <header><h2>Du matin au soir, elle tient vos comptes.</h2></header>
+ <div class="fx">
+ <div class="row k4">
+  <div class="txt"><h3>Vendre et rendre la monnaie</h3>
+   <ul class="k"><li>À l'unité, au carton, au poids, au détail ou en gros.</li><li>Une partie en espèces, le reste sur Orange Money ou à crédit.</li><li>Codes-barres avec la caméra du téléphone ou une douchette.</li><li>Reçu envoyé par WhatsApp ou SMS, ou imprimé.</li></ul></div>
+  <div class="phone sm"><img loading="lazy" src="captures/encaisser.webp" width="780" height="1520" alt="Écran Encaisser : total 700 000 GNF, le client donne 750 000, monnaie à rendre 50 000 GNF"></div>
  </div>
- <div class="row">
-  <div class="txt"><h3>Savoir qui vous doit combien</h3>
-   <p>Chaque crédit est noté au nom du client, avec la date promise. Les retards sont en rouge, et le message de relance est déjà écrit.</p>
-   <ul class="k"><li>Le client paie une partie maintenant, le reste plus tard.</li><li>Plafond de crédit par client.</li><li>Relance par WhatsApp ou SMS en un geste.</li></ul></div>
-  <div class="phone sm"><img loading="lazy" src="captures/clients.webp" width="780" height="1520" alt="Liste des clients avec leurs dettes et le bouton Relancer"></div>
- </div>
- <div class="row">
-  <div class="txt"><h3>Ne plus tomber en rupture</h3>
-   <p>Chaque vente sort du stock. L'application montre ce qui va manquer, propose les quantités et prépare la commande pour votre fournisseur.</p>
+ <div class="row k5">
+  <div class="txt"><h3>Racheter avant la rupture</h3>
+   <p>Chaque vente sort du stock. L'application montre ce qui va manquer et prépare la commande pour votre fournisseur.</p>
    <ul class="k"><li>Achats, fournisseurs et ce que vous leur devez.</li><li>Inventaire et pertes avec leur motif : casse, vol, périmé.</li><li>Dates de péremption : alertes à 30, 60 et 90 jours.</li><li>Catalogue de vos prix à partager avec vos clients.</li></ul></div>
-  <div class="phone sm"><img loading="lazy" src="captures/recommander.webp" width="780" height="1520" alt="Produits à recommander groupés par fournisseur"></div>
+  <div class="phone sm"><img loading="lazy" src="captures/stock.webp" width="780" height="1520" alt="Écran Stock : chaque produit avec son dessin, ce qui reste et ce qu'il faut racheter"></div>
  </div>
- <div class="row">
+ <div class="row k2">
   <div class="txt"><h3>Une caisse juste, chaque soir</h3>
    <p>Le matin, notez l'argent du tiroir. Le soir, comptez : l'application montre l'écart, en espèces comme sur Orange Money et MTN MoMo.</p>
    <ul class="k"><li>Dépenses par catégorie, avec le nom de celui qui a reçu l'argent.</li><li>SMS Orange Money collé et contrôlé : montant, date, numéro déjà utilisé.</li><li>Résumé du jour prêt à envoyer au patron par WhatsApp.</li></ul></div>
-  <div class="phone sm"><img loading="lazy" src="captures/cloture.webp" width="780" height="1520" alt="Clôture de caisse : attendu 200 000 GNF, compté 195 000, écart moins 5 000"></div>
+  <div class="phone sm"><img loading="lazy" src="captures/caisse.webp" width="780" height="1520" alt="Écran Caisse : ventes du jour, espèces, Orange Money, MTN MoMo et argent dans le tiroir"></div>
  </div>
- <div class="row">
+ <div class="row k3">
   <div class="txt"><h3>Savoir ce qui s'est passé en votre absence</h3>
-   <p>Chaque vendeur a son code. À votre retour, ouvrez le journal du patron sur le téléphone de la boutique : ventes annulées, prix changés, remises, crédits sans plafond, écarts de caisse. Personne ne peut y effacer une ligne.</p>
+   <p>Chaque vendeur a son code. À votre retour, le journal du patron montre les ventes annulées, les prix changés, les remises, les crédits sans plafond et les écarts de caisse. Personne ne peut y effacer une ligne.</p>
    <ul class="k"><li>Un vendeur ne change jamais un prix sans le code du patron.</li><li>Pour chaque ligne : qui l'a fait, quand, et qui l'a autorisé.</li><li>Les vendeurs ne voient pas vos bénéfices, sauf si vous le voulez.</li></ul></div>
   <div class="phone sm"><img loading="lazy" src="captures/journal.webp" width="780" height="1520" alt="Journal du patron avec les annulations, remises et écarts de caisse"></div>
  </div>
- <div class="row">
+ <div class="row k1">
   <div class="txt"><h3>Vendre à plusieurs, chacun sur son téléphone</h3>
    <p>Reliez jusqu'à 3 téléphones à la même boutique. Le stock, les prix et les dettes se mettent à jour d'un téléphone à l'autre dès qu'il y a internet.</p>
-   <ul class="k"><li>Le réseau coupe ? Chacun continue à vendre, et tout se rattrape ensuite.</li><li>Le téléphone d'un vendeur ne reçoit ni vos prix d'achat ni vos bénéfices.</li><li>Vous retirez un téléphone quand vous voulez.</li></ul><p class="mut">Nouveau, en période d'essai. Demandez votre code d'activation sur WhatsApp.</p></div>
+   <ul class="k"><li>Le réseau coupe ? Chacun continue à vendre, et tout se rattrape ensuite.</li><li>Le téléphone d'un vendeur ne reçoit ni vos prix d'achat ni vos bénéfices.</li><li>Vous retirez un téléphone quand vous voulez.</li></ul><p class="mut">Nouveau, en période d'essai. Demandez votre code d'activation sur WhatsApp.</p></div>
   <div class="phone sm"><img loading="lazy" src="captures/telephones.webp" width="780" height="1520" alt="Écran Téléphones reliés : le téléphone du patron et celui de deux vendeurs"></div>
  </div>
- <div class="row">
-  <div class="txt"><h3>Des chiffres pour décider, et pour votre comptable</h3>
-   <p>Ventes, marge, bénéfice estimé, produits qui rapportent le plus et stock qui dort. Le tout calculé sur votre téléphone.</p>
-   <ul class="k"><li>Livre de caisse, stock valorisé, créances et dettes en fichiers Excel.</li><li>Écritures préparées avec les comptes du plan SYSCOHADA, à vérifier par votre comptable.</li><li>Dossier d'activité à imprimer pour une banque ou une microfinance.</li><li>Plusieurs boutiques : chaque gérant envoie son rapport, vous voyez l'ensemble.</li></ul></div>
-  <div class="phone sm"><img loading="lazy" src="captures/rapports.webp" width="780" height="1520" alt="Rapport des 7 derniers jours : ventes, marge brute, bénéfice estimé"></div>
+ <div class="row gold" id="ohada">
+  <div class="txt"><h3>Des comptes prêts pour votre comptable</h3>
+   <p>Vos ventes, achats et dépenses deviennent des écritures, avec les numéros de comptes du plan SYSCOHADA. En fin d'année, l'application prépare le bilan, le compte de résultat et les notes sur le modèle OHADA des petites entités.</p>
+   <ul class="k"><li>Bénéfice estimé, produits qui rapportent le plus, stock qui dort.</li><li>Tout se télécharge en fichiers pour Excel, ou s'imprime.</li><li>Dossier d'activité pour une banque ou une microfinance.</li></ul><p class="mut">Un comptable doit vérifier et signer ces documents avant toute déclaration.</p></div>
+  <div class="phone sm"><img loading="lazy" src="captures/annee.webp" width="780" height="1520" alt="Écran Fin d'année OHADA : le bilan avec les stocks, les clients, la caisse et le total"></div>
  </div>
  </div>
 </div></section>
 
 <section class="part" id="metiers"><div class="wrap">
- <header><h2>Elle s'adapte à votre métier</h2><p class="mut">Au premier démarrage, vous choisissez votre activité. L'application active ce qu'il vous faut.</p></header>
- <div>
- <details class="job" open><summary>Alimentation, boissons, cosmétiques</summary><div><ul class="k"><li>Cartons, sachets et unités pour le même produit, chacun avec son prix.</li><li>Dates de péremption : le lot qui périme en premier est vendu en premier.</li><li>Produits préférés et plus vendus affichés d'abord.</li></ul></div></details>
- <details class="job"><summary>Salon de coiffure, maquillage, spa</summary><div><ul class="k"><li>Prestations avec leur durée, sans stock à suivre.</li><li>Réservations, message de rappel prêt à envoyer par WhatsApp, acompte déduit à l'arrivée du client.</li><li>Vos produits à vendre restent suivis en stock.</li></ul></div></details>
- <details class="job"><summary>Quincaillerie, matériaux</summary><div><ul class="k"><li>Vente au mètre, au kilo ou à la pièce, avec quantités à virgule.</li><li>Prix de détail et prix de gros.</li><li>Crédits clients avec plafond et date promise.</li></ul></div></details>
- <details class="job"><summary>Pharmacie</summary><div><ul class="k"><li>Lots et dates de péremption, avec rapport à imprimer.</li><li>Numéro d'ordonnance noté avec la vente.</li><li>Recherche des médicaments de même substance.</li></ul><p class="mut">Ce module aide au suivi. Il ne remplace ni le pharmacien ni la réglementation.</p></div></details>
- <details class="job"><summary>Agent Orange Money et MTN MoMo</summary><div><ul class="k"><li>Dépôts, retraits et commissions de la journée.</li><li>Solde attendu en espèces et sur chaque compte.</li></ul></div></details>
- <details class="job"><summary>Hors de Guinée</summary><div><p>Vous choisissez votre monnaie : franc guinéen, franc CFA, franc congolais, rwandais, burundais, comorien ou de Djibouti.</p></div></details>
+ <header><h2>Fait pour votre métier</h2><p class="lead">Au premier démarrage, touchez votre métier : les dessins, les familles et les options se préparent tout seuls.</p></header>
+ <div class="mts">
+ <details class="mt k1"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 17v16h26V17M5 17l4-10h22l4 10c0 3-5 3-5 0 0 3-5 3-5 0 0 3-5 3-5 0 0 3-5 3-5 0 0 3-5 3-5 0 0 3-5 3-5 0zM16 33v-9h8v9"/></svg><strong>Boutique</strong></summary><div><ul class="k"><li>Cartons, sachets et unités pour le même produit, chacun avec son prix.</li><li>Dates de péremption : le lot qui périme en premier est vendu en premier.</li><li>Produits préférés et plus vendus affichés d'abord.</li></ul></div></details>
+ <details class="mt k4"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M9 31a7.5 7.5 0 0 1 0-10.6L20.4 9A7.5 7.5 0 0 1 31 19.6L19.6 31A7.5 7.5 0 0 1 9 31zM14.7 14.7L25.3 25.3"/></svg><strong>Pharmacie</strong></summary><div><ul class="k"><li>Comprimé, gélule, sirop, gouttes, pommade : chaque forme a son dessin.</li><li>Lots et dates de péremption, avec rapport à imprimer.</li><li>Numéro d'ordonnance noté avec la vente.</li><li>Recherche des médicaments de même substance.</li></ul><p>Ce module aide au suivi. Il ne remplace ni le pharmacien ni la réglementation.</p></div></details>
+ <details class="mt k5"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 8h17c4 0 7 2 8 6-3-2-5-2-8-1v3H15v-3H8zM17 16h6v19h-6z"/></svg><strong>Quincaillerie</strong></summary><div><ul class="k"><li>Vente au mètre, au kilo ou à la pièce, avec quantités à virgule.</li><li>Prix de détail et prix de gros.</li><li>Crédits clients avec plafond et date promise.</li></ul></div></details>
+ <details class="mt k3"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M11 33a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM29 33a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM13.5 25L27 6M26.5 25L13 6"/></svg><strong>Salon de beauté</strong></summary><div><ul class="k"><li>Tresses, tissage, maquillage, ongles : des prestations avec leur durée, sans stock à suivre.</li><li>Un agenda pour les rendez-vous, et un message de rappel prêt à envoyer.</li><li>Acompte déduit à l'arrivée de la cliente.</li><li>Vos produits à vendre restent suivis en stock.</li></ul></div></details>
+ <details class="mt k2"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 13c4 0 6.5-1.5 6.5-4S24 5 20 5s-6.5 1.5-6.5 4S16 13 20 13zM20 23c6 0 10-2 10-5s-4-5-10-5-10 2-10 5 4 5 10 5zM20 35c8.5 0 14-2.5 14-6s-5.5-6-14-6-14 2.5-14 6 5.5 6 14 6z"/></svg><strong>Spa</strong></summary><div><ul class="k"><li>Massages, hammam, gommage, soins du visage, avec leur durée.</li><li>Rendez-vous, rappel par WhatsApp et acompte.</li><li>Huiles et produits suivis en stock.</li></ul></div></details>
+ <details class="mt k4"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 9h11v22H8zM22 13h11v18H22zM12 27h3M26 27h3"/></svg><strong>Agent Mobile Money</strong></summary><div><ul class="k"><li>Dépôts, retraits et commissions de la journée, sur Orange Money et MTN MoMo.</li><li>Solde attendu en espèces et sur chaque compte.</li></ul></div></details>
+ <details class="mt k6"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M21 5h13v13L19 33.5a2.5 2.5 0 0 1-3.5 0l-10-10a2.5 2.5 0 0 1 0-3.5zM27 12.5h.01"/></svg><strong>Autre métier</strong></summary><div><p>Vous choisissez vos dessins et vos familles. Tout le reste marche pareil : ventes, stock, dettes et caisse.</p></div></details>
+ <details class="mt k1"><summary><svg class="ds" viewBox="0 0 40 40" aria-hidden="true"><path d="M14 24a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM26 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16z"/></svg><strong>Hors de Guinée</strong></summary><div><p>Vous choisissez votre monnaie : franc guinéen, franc CFA, franc congolais, rwandais, burundais, comorien ou de Djibouti.</p></div></details>
  </div>
 </div></section>
 
-<section class="facts"><div class="wrap">
+<section class="facts dark"><div class="pag"></div><div class="wrap">
  <h2>Pensée pour le terrain</h2>
  <div class="grid">
-  <div><b>Sans internet</b><p>Une fois installée, elle marche hors ligne. Internet sert à envoyer un message et à recevoir les nouvelles versions.</p></div>
-  <div><b>Vos données chez vous</b><p>Vos ventes sont sur votre téléphone. Si vous en reliez plusieurs, elles voyagent chiffrées : nous ne pouvons pas les lire.</p></div>
+  <div><b>Vos données chez vous</b><p>Vos ventes sont sur votre téléphone. Si vous en reliez plusieurs, elles voyagent chiffrées : nous ne pouvons pas les lire.</p></div>
   <div><b>Sauvegarde protégée</b><p>Un fichier chiffré par votre mot de passe, à garder dans Google Drive, WhatsApp ou votre e-mail.</p></div>
   <div><b>Un code par personne</b><p>Le patron garde la main sur les prix, les remises, les retours et les annulations.</p></div>
-  <div><b>Facile à lire</b><p>Mode simple avec de gros boutons, et écriture plus grande au choix.</p></div>
+  <div><b>Facile à lire</b><p>Un dessin par produit, un mode simple avec de gros boutons, et une écriture plus grande au choix.</p></div>
   <div><b>Votre langue</b><p>En français. Vous pouvez ajouter vous-même le soussou, le pular ou le malinké.</p></div>
+  <div><b>Légère</b><p>Une seule page à télécharger. Internet sert ensuite à envoyer un message et à recevoir les nouvelles versions.</p></div>
  </div>
 </div></section>
 
 <section class="part" id="tarifs"><div class="wrap">
  <header><h2>Gratuit pendant la période d'essai</h2></header>
  <div class="pr">
-  <div class="now"><p class="amt">0 GNF</p><p>Toutes les fonctions sont ouvertes aujourd'hui, sans limite de produits ni de ventes.</p>
-   <ul class="k"><li>Ventes, stock, caisse et dettes clients</li><li>Vendeurs, journal du patron et rapports</li><li>Réservations, pharmacie, agent Mobile Money</li><li>Aide sur WhatsApp</li></ul>
+  <div class="k4"><p class="amt">0 GNF</p><p>Toutes les fonctions sont ouvertes aujourd'hui, sans limite de produits ni de ventes.</p>
+   <ul class="k"><li>Ventes, stock, caisse et dettes clients</li><li>Vendeurs, journal du patron, rapports et comptabilité</li><li>Rendez-vous, pharmacie, agent Mobile Money</li><li>Aide sur WhatsApp</li></ul>
    <a class="btn pri" href="#installer">Installer gratuitement</a></div>
-  <div class="later"><h3>Plus tard</h3><p>Une offre payante viendra avec de nouveaux services en ligne, comme la sauvegarde automatique.</p><p>Le prix sera annoncé avant. Vous choisirez alors librement de continuer ou non, et vous pourrez toujours exporter vos données.</p></div>
+  <div class="k6"><h3>Plus tard</h3><p>Une offre payante viendra avec de nouveaux services en ligne, comme la sauvegarde automatique.</p><p>Le prix sera annoncé avant. Vous choisirez alors librement de continuer ou non, et vous pourrez toujours exporter vos données.</p></div>
  </div>
 </div></section>
 
@@ -323,43 +370,43 @@ ul.k li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;heigh
  <header><h2>Un projet né pour les commerçants de Guinée</h2></header>
  <div class="who">
   <div><p>Beaucoup de commerces tiennent leurs comptes dans un cahier. Le réseau coupe, l'électricité aussi, et les logiciels de caisse demandent un ordinateur. Boutique Facile part de cette réalité : un téléphone suffit.</p>
-   <p><b>Abdoulaye Camara, fondateur.</b> Titulaire d'un MBA et comptable de formation, il a conçu l'application pour que les chiffres du soir soient justes et compris par tous.</p></div>
-  <div><p><b>Une idée, un problème, une démonstration ?</b></p><div class="btns"><a class="btn sec" href="https://wa.me/905338758483">Écrire sur WhatsApp</a></div></div>
+   <p><b>Abdoulaye Camara, fondateur.</b> Diplômé en droit des affaires de l'Université Kofi Annan et titulaire d'un MBA de l'Université Bahçeşehir de Chypre du Nord, il a conçu l'application pour que les chiffres du soir soient justes et compris par tous.</p></div>
+  <div><h3>Une idée, un problème, une démonstration&nbsp;?</h3><a class="btn sec" href="https://wa.me/905338758483">Écrire sur WhatsApp</a></div>
  </div>
  <h3>Où nous en sommes</h3>
  <ol class="rd">
-  <li class="ok"><div><span class="st">Fait</span><b>L'application est disponible</b><p>Android et iPhone, avec ventes, stock, dettes, caisse, vendeurs et comptabilité.</p></div></li>
-  <li class="cur"><div><span class="st">Maintenant</span><b>Essais avec les premiers commerçants</b><p>Nous cherchons des commerces volontaires. Leurs remarques décideront des prochaines améliorations.</p></div></li>
-  <li><div><span class="st">Ensuite</span><b>Google Play</b><p>Pour installer l'application depuis le magasin d'Android.</p></div></li>
-  <li><div><span class="st">Plus tard</span><b>Services en ligne</b><p>Sauvegarde automatique et suivi sur ordinateur.</p></div></li>
+  <li class="ok"><span class="st">Fait</span><b>L'application est disponible</b><p>Android et iPhone, avec ventes, stock, dettes, caisse, vendeurs et comptabilité.</p></li>
+  <li class="cur"><span class="st">Maintenant</span><b>Essais avec les premiers commerçants</b><p>Nous cherchons des commerces volontaires. Leurs remarques décideront des prochaines améliorations.</p></li>
+  <li><span class="st">Ensuite</span><b>Google Play</b><p>Pour installer l'application depuis le magasin d'Android.</p></li>
+  <li><span class="st">Plus tard</span><b>Services en ligne</b><p>Sauvegarde automatique et suivi sur ordinateur.</p></li>
  </ol>
 </div></section>
 
 <section class="part" id="questions"><div class="wrap">
  <header><h2>Questions fréquentes</h2></header>
- <div>
+ <div class="qs">
  <details class="job"><summary>Est-ce que ça marche vraiment sans internet ?</summary><div><p>Oui. Il faut internet une première fois pour installer. Ensuite, vous vendez, gérez le stock et clôturez la caisse sans connexion.</p></div></details>
  <details class="job"><summary>Et si je perds mon téléphone ?</summary><div><p>Vous installez l'application sur un nouveau téléphone et vous restaurez votre dernière sauvegarde. Sans sauvegarde, les données sont perdues : faites-en une chaque soir, l'application vous le rappelle.</p></div></details>
  <details class="job"><summary>Quel matériel faut-il ?</summary><div><p>Un téléphone Android avec Chrome, ou un iPhone avec Safari. L'imprimante et la douchette pour codes-barres sont facultatives : le reçu part aussi par WhatsApp.</p></div></details>
  <details class="job"><summary>L'application encaisse-t-elle Orange Money à ma place ?</summary><div><p>Non. Le client vous paie comme d'habitude, et vous notez le paiement. L'application aide à contrôler le SMS, mais vérifiez toujours votre solde.</p></div></details>
  <details class="job"><summary>Mon vendeur peut-il tricher ?</summary><div><p>Aucune application n'empêche tout. Ici, chaque vendeur a son code, ne change pas les prix seul, et ses annulations, crédits et écarts apparaissent dans le journal du patron.</p></div></details>
- <details class="job"><summary>Les documents suffisent-ils pour les impôts ?</summary><div><p>Non. Les rapports et les écritures préparent le travail. Un comptable doit les vérifier avant toute déclaration.</p></div></details>
+ <details class="job"><summary>Les documents suffisent-ils pour les impôts ?</summary><div><p>Non. Les écritures et le dossier de fin d'année OHADA préparent le travail. Un comptable doit les vérifier et les signer avant toute déclaration.</p></div></details>
  <details class="job"><summary>Puis-je l'utiliser sur deux téléphones ?</summary><div><p>Oui, jusqu'à 3 téléphones pour la même boutique, avec un code d'activation gratuit pendant l'essai. Chaque vendeur ouvre et ferme sa propre caisse. Pour plusieurs boutiques, chacune envoie son rapport et vous voyez l'ensemble.</p></div></details>
  </div>
 </div></section>
 
-<section class="facts" id="installer"><div class="wrap">
- <h2>Installez-la maintenant, sans liste d'attente</h2>
- <div class="two">
-  <div style="border-color:#fff"><h3>Sur Android</h3><ol><li>Ouvrez <b>boutiquefacile.app</b> dans Chrome.</li><li>Touchez <b>Installer l'application</b>, ou le menu ⋮ puis <b>Ajouter à l'écran d'accueil</b>.</li><li>Ouvrez Boutique Facile par son icône.</li></ol></div>
-  <div style="border-color:#fff"><h3>Sur iPhone</h3><ol><li>Ouvrez <b>boutiquefacile.app</b> dans Safari.</li><li>Touchez <b>Partager</b>, puis <b>Sur l'écran d'accueil</b>.</li><li>Ouvrez Boutique Facile par son icône.</li></ol></div>
- </div>
+<section class="end dark" id="installer"><div class="pag"></div><div class="wrap">
+ <h2>Fermez le cahier, ouvrez la boutique.</h2>
  <div class="btns"><a class="btn pri" href="https://boutiquefacile.app/">Ouvrir l'application</a><a class="btn sec" href="guide.html">Lire le guide</a></div>
- <div class="copy"><span class="url" id="url" style="color:var(--ink)">https://boutiquefacile.app/</span><button type="button" id="cp">Copier le lien</button></div>
+ <p class="mut">Gratuit pendant la période d'essai. Android et iPhone, aucun compte à créer, aucune carte bancaire.</p>
+ <div class="two">
+  <div><h3>Sur Android</h3><ol><li>Ouvrez <b>boutiquefacile.app</b> dans Chrome.</li><li>Touchez <b>Installer l'application</b>, ou le menu ⋮ puis <b>Ajouter à l'écran d'accueil</b>.</li><li>Ouvrez Boutique Facile par son icône.</li></ol></div>
+  <div><h3>Sur iPhone</h3><ol><li>Ouvrez <b>boutiquefacile.app</b> dans Safari.</li><li>Touchez <b>Partager</b>, puis <b>Sur l'écran d'accueil</b>.</li><li>Ouvrez Boutique Facile par son icône.</li></ol></div>
+ </div>
+ <div class="copy"><span class="url" id="url">https://boutiquefacile.app/</span><button type="button" id="cp">Copier le lien</button></div>
 </div></section>
-
 <footer class="ft"><div class="wrap">
- <div><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="lgi" aria-hidden="true" focusable="false"><rect width="256" height="256" rx="56.01" fill="#0E6B47"/><g transform="translate(78.74 43.01) scale(0.52)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23,213V23H108.1A43.7,43.7 0 0 1 108.1,110.4H23M23,110.4H114.5A51.3,51.3 0 0 1 114.5,213H23" stroke="#FFFFFF" stroke-width="46"/><path d="M9.5,268.5H179.3M9.5,304.5H179.3" stroke="#F5B800" stroke-width="19"/></g></svg><span>Boutique Facile</span></a><p class="mut">Caisse, stock et dettes clients pour les petits commerces, même sans internet.</p></div>
+ <div><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="lgi" aria-hidden="true" focusable="false"><rect width="256" height="256" rx="56.01" fill="#0E6B47"/><g transform="translate(78.74 43.01) scale(0.52)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23,213V23H108.1A43.7,43.7 0 0 1 108.1,110.4H23M23,110.4H114.5A51.3,51.3 0 0 1 114.5,213H23" stroke="#FFFFFF" stroke-width="46"/><path d="M9.5,268.5H179.3M9.5,304.5H179.3" stroke="#F5B800" stroke-width="19"/></g></svg><span>Boutique Facile</span></a><p>Caisse, stock et dettes clients pour les petits commerces, même sans internet.</p></div>
  <div><b>Application</b><a href="#video">La vidéo</a><a href="#fonctions">Fonctions</a><a href="#metiers">Métiers</a><a href="#tarifs">Tarifs</a><a href="#installer">Installer</a></div>
  <div><b>Aide</b><a href="guide.html">Guide d'utilisation</a><a href="#questions">Questions fréquentes</a><a href="mentions.html">Mentions légales</a><a href="mentions.html">Confidentialité</a></div>
  <div><b>Contact</b><a href="https://wa.me/905338758483">WhatsApp +90&nbsp;533&nbsp;875&nbsp;84&nbsp;83</a><a href="#projet">Le projet</a></div>
